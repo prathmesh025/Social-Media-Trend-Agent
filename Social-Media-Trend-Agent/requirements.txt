@@ -1,0 +1,8 @@
+pandas
+numpy
+streamlit
+matplotlib
+nltk
+scikit-learn
+wordcloud
+psycopg2-binary
